@@ -1,4 +1,4 @@
-FROM node:22-slim AS asset-builder
+FROM node:26-slim AS asset-builder
 
 WORKDIR /app
 
