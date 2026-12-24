@@ -14,7 +14,7 @@ RUN npx html-minifier-terser \
     --remove-redundant-attributes --remove-script-type-attributes \
     --remove-tag-whitespace --use-short-doctype --minify-css true --minify-js true
 
-FROM python:3.14-slim
+FROM python:3.15-slim
 
 WORKDIR /app
 
